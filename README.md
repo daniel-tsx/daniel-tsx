@@ -38,21 +38,9 @@ const daniel = {
     'Background Jobs',
   ],
 
-  web3: {
-    experience: '4 years in production',
-    networks: ['EVM', 'Solana'],
-    libraries: ['Wagmi', 'Viem', 'ethers.js', 'RainbowKit'],
-    work: [
-      'NFT marketplace flows',
-      'Wallet authentication & account linking',
-      'Smart contract integrations',
-      'On-chain / off-chain transaction synchronization',
-    ],
-  },
-
   currentFocus: [
     'Full-stack engineering',
-    'Web3 applications',
+    'AI-powered applications',
     'Application & system architecture',
     'AI-assisted engineering workflows',
   ],
@@ -77,15 +65,6 @@ Outside professional work, I use **Eastbase Studio** as a personal engineering l
 <tr>
 <td width="50%" valign="top">
 
-### ⛓️ [Web3 Marketplace](https://github.com/daniel-tsx/web3-marketplace)
-
-A modern Web3 application lab focused on wallet-connected product architecture, marketplace flows, multi-chain concerns, and production-style integration patterns.
-
-**Focus:** EVM · Solana · Wallet Auth · Marketplace · Wagmi/Viem
-
-</td>
-<td width="50%" valign="top">
-
 ### 💳 Payments & Fintech Architecture
 
 [**fintech**](https://github.com/daniel-tsx/fintech) · [**fintech-microservices**](https://github.com/daniel-tsx/fintech-microservices)
@@ -108,64 +87,8 @@ A pair of projects exploring a production-style Shopify backend-for-frontend and
 **Focus:** Shopify · React · BFF · Storefront · Caching
 
 </td>
-<td width="50%" valign="top">
-
-### 📡 [StackPulse](https://stackpulse.work)
-
-A live nonprofit product built and operated end-to-end. Technically simple by design, but useful as a real-world example of shipping, deployment, monitoring, iteration, and operating a product with meaningful daily usage.
-
-**Focus:** Product Delivery · Operations · Monitoring · Production
-
-</td>
 </tr>
 </table>
-
-<br/>
-
-## 🚀 Eastbase Studio — Personal Engineering Lab
-
-**Eastbase Studio is a personal product and engineering lab, separate from my professional roles.**
-
-I use it to experiment with shipping end-to-end SaaS products, AI features, product workflows, infrastructure choices, and developer tooling.
-
-<details>
-<summary><strong>Selected products</strong></summary>
-
-<br/>
-
-<table>
-<tr>
-<td width="33%" valign="top">
-
-### 🗺️ [SmartTrips.app](https://smarttrips.app)
-
-AI-assisted trip planning that turns vague travel ideas into structured, editable itineraries.
-
-`Next.js` `AI` `Mapbox` `Travel UX`
-
-</td>
-<td width="33%" valign="top">
-
-### 📨 [DueKind](https://www.duekind.com)
-
-Receivables workflow for freelancers and small teams, including invoice tracking and relationship-safe follow-ups.
-
-`Next.js` `Gmail API` `Drizzle` `AI`
-
-</td>
-<td width="33%" valign="top">
-
-### 🔥 [BurnCap](https://burncap.app)
-
-AI cost monitoring for small teams, with feature/model attribution and budget guardrails.
-
-`AI Cost` `SaaS Ops` `Budgeting`
-
-</td>
-</tr>
-</table>
-
-</details>
 
 <br/>
 
@@ -259,10 +182,8 @@ AI cost monitoring for small teams, with feature/model attribution and budget gu
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white)](https://daniel-tsx.dev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/daniel-tsx)
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/daniel-tsx)
-[![Eastbase Studio](https://img.shields.io/badge/Eastbase_Studio-0F172A?style=for-the-badge&logo=vercel&logoColor=white)](https://eastbase.studio)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:danieln.tsx@gmail.com)
 
 </div>
