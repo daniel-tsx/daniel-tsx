@@ -1,209 +1,35 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=185&section=header&text=Daniel%20Nguyen&fontSize=44&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Senior%20Software%20Engineer%20%7C%20React%20%2F%20Next.js%20%7C%20Node.js%20%7C%20Web3&descSize=16&descAlignY=53"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=24,25,26&height=185&section=header&text=Daniel%20Nguyen&fontSize=44&fontColor=134e4a&animation=twinkling&fontAlignY=32&desc=Senior%20Software%20Engineer%20%7C%20React%20%2F%20Next.js%20%7C%20Node.js%20%7C%20Web3&descSize=16&descAlignY=53"/>
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=185&section=header&text=Daniel%20Nguyen&fontSize=44&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Senior%20Software%20Engineer%20%7C%20React%20%2F%20Next.js%20%7C%20Node.js%20%7C%20Web3&descSize=16&descAlignY=53"/>
-</picture>
+# Daniel Nguyen
 
-<div align="center">
+Software engineer in Ho Chi Minh City, working since 2017. Frontend first, now also backend and LLM integration.
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1200&color=6366F1&center=true&vCenter=true&random=false&width=860&lines=9%2B+years+building+production+web+applications;4+years+of+production+Web3+across+EVM+and+Solana;React+%2F+Next.js+%2F+TypeScript+with+full-stack+ownership;Architecture%2C+performance%2C+integrations%2C+and+product+delivery;AI-assisted+workflows%2C+engineering+judgment+first)](https://git.io/typing-svg)
+Open to Forward Deployed Engineer and AI Engineer roles.
 
-</div>
+[![A banknote with the 100 printed twice, a sleeping elephant, and four notes, three with the same serial number](https://daniel-tsx.dev/opengraph-image.jpg)](https://daniel-tsx.dev/?fail=kill,triple&protections=off)
 
-<br/>
+**[Break this payment](https://daniel-tsx.dev)**: a $100 card payment, printed as a banknote. You choose what fails, and a real Postgres in your browser keeps the ledger. You can attack the ledger with SQL too.
 
-## 👋 About Me
+## Work
 
-```ts
-const daniel = {
-  location: 'Vietnam 🇻🇳',
-  role: 'Senior Software Engineer',
-  experience: '9+ years',
+| Years | Company | Role |
+| --- | --- | --- |
+| 2022–2026 | Blockpixels | Senior Frontend Engineer / Technical Lead. React, Next.js, Web3, social platforms and real-time chat |
+| about 2020–2021 | 2359 Media | Frontend engineering on client projects |
+| 2017–2019 | FPT Software | Frontend and software development |
 
-  strengths: [
-    'React',
-    'Next.js',
-    'TypeScript',
-    'Software Architecture',
-    'Performance',
-    'Complex Product Workflows',
-  ],
+## Public engineering labs
 
-  fullStack: [
-    'Node.js',
-    'PostgreSQL',
-    'Redis',
-    'REST / GraphQL APIs',
-    'Authentication & Authorization',
-    'Background Jobs',
-  ],
+Built to study one hard problem each. They are not commercial systems.
 
-  currentFocus: [
-    'Full-stack engineering',
-    'AI-powered applications',
-    'Application & system architecture',
-    'AI-assisted engineering workflows',
-  ],
-}
-```
+- **[fintech](https://github.com/daniel-tsx/fintech)** keeps money right when calls repeat, fail half way or get no answer. A payment and the note to charge it are saved together, and only a signed confirmation from the provider records the charge in the ledger.
+- **[web3-marketplace](https://github.com/daniel-tsx/web3-marketplace)** is one vehicle marketplace on EVM, Solana and Sui. A buyer's approval must fit only the exact listing they reviewed, even if the seller lists it again in between. The contracts are not on a public network.
+- **[stack-pulse](https://github.com/daniel-tsx/stack-pulse)** fetches GitHub releases on a schedule and has an LLM summarise each one, with breaking changes listed on their own. Coding agents can ask it what changed through an MCP server.
 
-I'm a software engineer with **9+ years of professional experience** building modern web applications.
+## Skills
 
-My strongest background is in **React, Next.js, TypeScript, frontend architecture, and performance**. Over the last few years, I've expanded further into full-stack engineering with **Node.js, PostgreSQL, Redis, APIs, authentication, background jobs, and application architecture**.
+- **Deepest:** React, Next.js, TypeScript
+- **Also:** Node.js, NestJS, PostgreSQL, Redis, queues, LLM integration, AI coding agents
+- **Web3:** 4 years
 
-I also have **4 years of production Web3 experience**, working across multiple EVM networks and Solana on wallet-connected applications, NFT marketplace flows, account linking, smart contract interactions, and transaction synchronization.
+## Contact
 
-Outside professional work, I use **Eastbase Studio** as a personal engineering lab for end-to-end product development, architecture experiments, and AI-assisted workflows.
-
-<br/>
-
-## 🧪 Featured Engineering Work
-
-> These public repositories are engineering labs and learning/reference projects unless explicitly marked otherwise. They are not client production source code.
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 💳 Payments & Fintech Architecture
-
-[**fintech**](https://github.com/daniel-tsx/fintech) · [**fintech-microservices**](https://github.com/daniel-tsx/fintech-microservices)
-
-Production-oriented payment architecture exploring idempotency, durable transaction boundaries, outbox processing, webhooks, asynchronous workers, and service decomposition.
-
-**Focus:** Node.js · PostgreSQL · Redis · Queues · Payments
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🛍️ Shopify Commerce Lab
-
-[**shopify**](https://github.com/daniel-tsx/shopify) · [**shopify-storefront**](https://github.com/daniel-tsx/shopify-storefront)
-
-A pair of projects exploring a production-style Shopify backend-for-frontend and storefront architecture, including commerce data flows, caching, and React storefront patterns.
-
-**Focus:** Shopify · React · BFF · Storefront · Caching
-
-</td>
-</tr>
-</table>
-
-<br/>
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-### Frontend
-
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![TanStack Query](https://img.shields.io/badge/TanStack_Query-FF4154?style=for-the-badge&logo=reactquery&logoColor=white)
-
-### Backend & Data
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white)
-![REST APIs](https://img.shields.io/badge/REST_APIs-0F172A?style=for-the-badge)
-![Drizzle](https://img.shields.io/badge/Drizzle-C5F74E?style=for-the-badge&logo=drizzle&logoColor=black)
-
-### Web3
-
-![Ethereum](https://img.shields.io/badge/EVM-3C3C3D?style=for-the-badge&logo=ethereum&logoColor=white)
-![Solana](https://img.shields.io/badge/Solana-000000?style=for-the-badge&logo=solana&logoColor=white)
-![Wagmi](https://img.shields.io/badge/Wagmi-111827?style=for-the-badge)
-![Viem](https://img.shields.io/badge/Viem-111827?style=for-the-badge)
-![ethers.js](https://img.shields.io/badge/ethers.js-2535A0?style=for-the-badge)
-![RainbowKit](https://img.shields.io/badge/RainbowKit-0E76FD?style=for-the-badge)
-
-### Platform & Product Infrastructure
-
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
-![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white)
-![Background Jobs](https://img.shields.io/badge/Background_Jobs-334155?style=for-the-badge)
-![Webhooks](https://img.shields.io/badge/Webhooks-475569?style=for-the-badge)
-
-### AI-Assisted Engineering
-
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge)
-![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
-![Codex](https://img.shields.io/badge/Codex-412991?style=for-the-badge&logo=openai&logoColor=white)
-![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge)
-![Cursor](https://img.shields.io/badge/Cursor-000000?style=for-the-badge)
-
-</div>
-
-<br/>
-
-## 🧭 How I Work
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### Engineering
-
-- Start from system behavior and failure modes, not only implementation
-- Keep architecture proportional to the product and scale
-- Care deeply about frontend performance and interaction quality
-- Design APIs, async flows, caching, and state transitions explicitly
-- Prefer observable, reviewable production systems
-
-</td>
-<td width="50%" valign="top">
-
-### Product & Delivery
-
-- Translate requirements into clear technical boundaries
-- Work comfortably in existing codebases and incremental migrations
-- Ship end-to-end features instead of optimizing only one layer
-- Use AI tools to accelerate research, implementation, review, and testing
-- Keep final engineering decisions under human ownership
-
-</td>
-</tr>
-</table>
-
-<br/>
-
-## 🤝 Let's Connect
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/daniel-tsx)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/daniel-tsx)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:danieln.tsx@gmail.com)
-
-</div>
-
-<br/>
-
-<div align="center">
-
-**Senior engineering, strong frontend craft, full-stack ownership, and production Web3 experience.**
-
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=daniel-tsx&style=for-the-badge&color=6366F1" alt="Profile Views"/>
-</div>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=24,25,26&height=100&section=footer"/>
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer"/>
-</picture>
+[danieln.tsx@gmail.com](mailto:danieln.tsx@gmail.com) · [LinkedIn](https://www.linkedin.com/in/daniel-tsx) · [CV](https://daniel-tsx.dev/cv)
